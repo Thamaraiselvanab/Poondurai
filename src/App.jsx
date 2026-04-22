@@ -6,6 +6,9 @@ import ClanGrandeur from "./components/ClanGrandeur";
 import Temples from "./components/Temples";
 import { LanguageProvider } from "./context/LanguageContext";
 
+import ContactCTA from "./components/ContactCTA";
+import Footer from "./components/Footer";
+
 function App() {
   return (
     <LanguageProvider>
@@ -16,6 +19,8 @@ function App() {
         <Temples />
         <ClanGrandeur />
         <KulaGuru />
+        <ContactCTA />
+        <Footer />
       </div>
     </LanguageProvider>
   );

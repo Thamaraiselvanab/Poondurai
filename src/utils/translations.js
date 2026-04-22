@@ -72,6 +72,33 @@ export const translations = {
       heading: "Grandeur of Poondurai Kaadai Clan",
       p1: "The dignity of Kongu soil and the specialties of Poondurai land, to the extent of being praised as 'Vanmaisir Poondurai', the people of Kaadai clan have brought pride to Kongu soil through their bravery, social service, and spirituality.",
       link: "Explore Clan Grandeur"
+    },
+    connect: {
+      heading: "Connect With Us",
+      sub1: "Have questions or want to visit?",
+      sub2: "We want to hear from you.",
+      link: "Contact Us"
+    },
+    footer: {
+      title: "Poondurai Kaadai",
+      description: "A sacred place of devotion and spiritual heritage in Tamil Nadu. Preserving ancient traditions for generations.",
+      explore: {
+        title: "Explore",
+        temples: "Our Temples",
+        gallery: "Gallery",
+        blog: "Blog"
+      },
+      services: {
+        title: "Online Services",
+        donation: "Donation"
+      },
+      connect: {
+        title: "Connect",
+        contact: "Contact Us"
+      },
+      rights: "All rights reserved.",
+      privacy: "Privacy",
+      terms: "Terms"
     }
   },
   ta: {
@@ -147,6 +174,33 @@ export const translations = {
       heading: "பூந்துறை காடை குலப் பெருமை",
       p1: "கொங்கு மண்ணின் மாண்பும் பூந்துறை நாட்டின் சிறப்புகளும், 'வண்மைசேர் பூந்துறை' என்று போற்றப்படும் அளவிற்கு, காடை குலத்தினர் வீரத்திலும், சமூகப் பணியிலும், மற்றும் ஆன்மீகத்திலும் கொங்கு மண்ணிற்குப் பெருமை சேர்த்துள்ளனர்.",
       link: "குலப்பெருமையை ஆராயுங்கள்"
+    },
+    connect: {
+      heading: "எங்களுடன் இணையுங்கள்",
+      sub1: "கேள்விகள் உள்ளனவா அல்லது வர விரும்புகிறீர்களா?",
+      sub2: "உங்களிடமிருந்து கேட்க விரும்புகிறோம்.",
+      link: "தொடர்பு கொள்ளுங்கள்"
+    },
+    footer: {
+      title: "பூந்துறை காடை",
+      description: "தமிழ்நாட்டில் பக்தி மற்றும் ஆன்மீக பாரம்பரியத்தின் புனித இடம். பல தலைமுறைகளாக பண்டைய மரபுகளைப் பாதுகாத்து வருகிறோம்.",
+      explore: {
+        title: "ஆராயுங்கள்",
+        temples: "எங்கள் கோவில்கள்",
+        gallery: "படக்காட்சி",
+        blog: "வலைப்பதிவு"
+      },
+      services: {
+        title: "மின் சேவைகள்",
+        donation: "நன்கொடை"
+      },
+      connect: {
+        title: "இணைக்கவும்",
+        contact: "தொடர்பு கொள்ளுங்கள்"
+      },
+      rights: "அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.",
+      privacy: "தனியுரிமை",
+      terms: "விதிமுறைகள்"
     }
   }
 };
